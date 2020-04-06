@@ -4,4 +4,4 @@ Beta phase: The initial development will be done using Microsoft Teams and Azure
 
 Feel free to collaborate and send issues. 
 
-Initial Team: [Jorge Maia](https://github.com/jorgemaia), [Anderson Rodrigues] (https://github.com/anderson-r), [Rebeca Sousa] (https://github.com/rebecahss)
+Initial Team: [Jorge Maia](https://github.com/jorgemaia), [Anderson Rodrigues](https://github.com/anderson-r), [Rebeca Sousa](https://github.com/rebecahss)
